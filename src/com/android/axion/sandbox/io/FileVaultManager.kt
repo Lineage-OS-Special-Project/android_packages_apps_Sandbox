@@ -453,16 +453,6 @@ class FileVaultManager(private val context: Context) {
     fun decryptToBitmap(vaultFile: VaultFile): Bitmap? {
         thumbnailCache.get(vaultFile.id)?.let { return it }
 
-        val thumbCache = File(context.cacheDir, "thumb_cache").apply { if (!exists()) mkdirs() }
-        val cachedThumb = File(thumbCache, vaultFile.id)
-        if (cachedThumb.exists()) {
-            val bitmap = BitmapFactory.decodeFile(cachedThumb.absolutePath)
-            if (bitmap != null) {
-                thumbnailCache.put(vaultFile.id, bitmap)
-                return bitmap
-            }
-        }
-
         return try {
             val decryptedFile = openDecryptedFile(vaultFile) ?: return null
             ParcelFileDescriptor.AutoCloseInputStream(decryptedFile).use { input ->
@@ -470,9 +460,6 @@ class FileVaultManager(private val context: Context) {
                 val bitmap = BitmapFactory.decodeStream(input, null, options)
                 if (bitmap != null) {
                     thumbnailCache.put(vaultFile.id, bitmap)
-                    FileOutputStream(cachedThumb).use { fos ->
-                        bitmap.compress(Bitmap.CompressFormat.JPEG, 70, fos)
-                    }
                 }
                 bitmap
             }
@@ -482,16 +469,6 @@ class FileVaultManager(private val context: Context) {
     fun decryptToVideoThumbnail(vaultFile: VaultFile): Bitmap? {
         val cacheKey = vaultFile.id + "_v"
         thumbnailCache.get(cacheKey)?.let { return it }
-
-        val thumbCache = File(context.cacheDir, "thumb_cache").apply { if (!exists()) mkdirs() }
-        val cachedThumb = File(thumbCache, cacheKey)
-        if (cachedThumb.exists()) {
-            val bitmap = BitmapFactory.decodeFile(cachedThumb.absolutePath)
-            if (bitmap != null) {
-                thumbnailCache.put(cacheKey, bitmap)
-                return bitmap
-            }
-        }
 
         return try {
             val decryptedFile = openDecryptedFile(vaultFile) ?: return null
@@ -506,9 +483,6 @@ class FileVaultManager(private val context: Context) {
             }
             if (bitmap != null) {
                 thumbnailCache.put(cacheKey, bitmap)
-                FileOutputStream(cachedThumb).use { fos ->
-                    bitmap.compress(Bitmap.CompressFormat.JPEG, 70, fos)
-                }
             }
             bitmap
         } catch (e: Exception) { null }
