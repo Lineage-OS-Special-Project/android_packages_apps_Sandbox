@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package com.crdroid.sandbox.ui
+package com.losp.sandbox.ui
 
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager

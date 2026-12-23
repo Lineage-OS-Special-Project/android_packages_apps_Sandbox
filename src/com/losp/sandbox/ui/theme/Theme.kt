@@ -14,7 +14,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.crdroid.sandbox.ui.theme
+package com.losp.sandbox.ui.theme
 
 import android.app.Activity
 import android.content.Context

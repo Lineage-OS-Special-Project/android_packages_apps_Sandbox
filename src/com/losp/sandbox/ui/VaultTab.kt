@@ -15,7 +15,7 @@
  */
 @file:OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 
-package com.crdroid.sandbox.ui
+package com.losp.sandbox.ui
 
 import android.content.Context
 import android.content.Intent
@@ -67,13 +67,13 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
-import com.crdroid.sandbox.R
-import com.crdroid.sandbox.io.FileVaultManager
-import com.crdroid.sandbox.io.VaultFile
-import com.crdroid.sandbox.ui.components.EmptyState
-import com.crdroid.sandbox.ui.components.PreferenceGroupTitle
-import com.crdroid.sandbox.ui.components.SandboxTextButton
-import com.crdroid.sandbox.ui.components.SandboxTonalButton
+import com.losp.sandbox.R
+import com.losp.sandbox.io.FileVaultManager
+import com.losp.sandbox.io.VaultFile
+import com.losp.sandbox.ui.components.EmptyState
+import com.losp.sandbox.ui.components.PreferenceGroupTitle
+import com.losp.sandbox.ui.components.SandboxTextButton
+import com.losp.sandbox.ui.components.SandboxTonalButton
 import kotlinx.coroutines.*
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
@@ -585,7 +585,7 @@ private fun openVaultFileInternal(context: Context, file: VaultFile, uri: Uri) {
     } catch (e: Exception) {}
 }
 
-private const val VAULT_AUTHORITY = "com.crdroid.sandbox.vault"
+private const val VAULT_AUTHORITY = "com.losp.sandbox.vault"
 
 private fun formatFileSize(size: Long): String {
     if (size <= 0) return "0 B"

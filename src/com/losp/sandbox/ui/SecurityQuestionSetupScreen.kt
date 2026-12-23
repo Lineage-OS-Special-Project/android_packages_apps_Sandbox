@@ -15,7 +15,7 @@
  */
 @file:OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 
-package com.crdroid.sandbox.ui
+package com.losp.sandbox.ui
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -36,14 +36,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.text.input.ImeAction
-import com.crdroid.sandbox.R
-import com.crdroid.sandbox.security.SandboxSecurityManager
-import com.crdroid.sandbox.ui.components.ListPreference
-import com.crdroid.sandbox.ui.components.PreferenceGroup
-import com.crdroid.sandbox.ui.components.SandboxButton
-import com.crdroid.sandbox.ui.components.SandboxTextButton
-import com.crdroid.sandbox.ui.components.SettingsList
-import com.crdroid.sandbox.ui.components.SettingsScaffold
+import com.losp.sandbox.R
+import com.losp.sandbox.security.SandboxSecurityManager
+import com.losp.sandbox.ui.components.ListPreference
+import com.losp.sandbox.ui.components.PreferenceGroup
+import com.losp.sandbox.ui.components.SandboxButton
+import com.losp.sandbox.ui.components.SandboxTextButton
+import com.losp.sandbox.ui.components.SettingsList
+import com.losp.sandbox.ui.components.SettingsScaffold
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable

@@ -15,7 +15,7 @@
  */
 @file:OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 
-package com.crdroid.sandbox.ui
+package com.losp.sandbox.ui
 
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import android.content.Intent
@@ -44,17 +44,17 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import com.crdroid.sandbox.R
-import com.crdroid.sandbox.security.LockedAppBehavior
-import com.crdroid.sandbox.security.PrivateSectionBehavior
-import com.crdroid.sandbox.security.SecurityType
-import com.crdroid.sandbox.ui.components.BasePreference
-import com.crdroid.sandbox.ui.components.ClickablePreference
-import com.crdroid.sandbox.ui.components.ListPreference
-import com.crdroid.sandbox.ui.components.PreferenceGroup
-import com.crdroid.sandbox.ui.components.SettingsList
-import com.crdroid.sandbox.ui.components.SettingsScaffold
-import com.crdroid.sandbox.ui.components.SwitchPreference
+import com.losp.sandbox.R
+import com.losp.sandbox.security.LockedAppBehavior
+import com.losp.sandbox.security.PrivateSectionBehavior
+import com.losp.sandbox.security.SecurityType
+import com.losp.sandbox.ui.components.BasePreference
+import com.losp.sandbox.ui.components.ClickablePreference
+import com.losp.sandbox.ui.components.ListPreference
+import com.losp.sandbox.ui.components.PreferenceGroup
+import com.losp.sandbox.ui.components.SettingsList
+import com.losp.sandbox.ui.components.SettingsScaffold
+import com.losp.sandbox.ui.components.SwitchPreference
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.crdroid.sandbox
+package com.losp.sandbox
 
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricPrompt
@@ -44,21 +44,21 @@ import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.lifecycleScope
-import com.crdroid.sandbox.io.BackupManager
-import com.crdroid.sandbox.io.VaultAccessController
-import com.crdroid.sandbox.security.LockedAppBehavior
-import com.crdroid.sandbox.security.PrivateSectionBehavior
-import com.crdroid.sandbox.security.SecurityType
-import com.crdroid.sandbox.security.SandboxSecurityManager
-import com.crdroid.sandbox.ui.ForgotPasswordScreen
-import com.crdroid.sandbox.ui.LockScreen
-import com.crdroid.sandbox.ui.PasswordScreen
-import com.crdroid.sandbox.ui.PatternScreen
-import com.crdroid.sandbox.ui.SandboxApp
-import com.crdroid.sandbox.ui.SecurityQuestionSetupScreen
-import com.crdroid.sandbox.ui.SecuritySetupScreen
-import com.crdroid.sandbox.ui.SettingsScreen
-import com.crdroid.sandbox.ui.theme.SandboxTheme
+import com.losp.sandbox.io.BackupManager
+import com.losp.sandbox.io.VaultAccessController
+import com.losp.sandbox.security.LockedAppBehavior
+import com.losp.sandbox.security.PrivateSectionBehavior
+import com.losp.sandbox.security.SecurityType
+import com.losp.sandbox.security.SandboxSecurityManager
+import com.losp.sandbox.ui.ForgotPasswordScreen
+import com.losp.sandbox.ui.LockScreen
+import com.losp.sandbox.ui.PasswordScreen
+import com.losp.sandbox.ui.PatternScreen
+import com.losp.sandbox.ui.SandboxApp
+import com.losp.sandbox.ui.SecurityQuestionSetupScreen
+import com.losp.sandbox.ui.SecuritySetupScreen
+import com.losp.sandbox.ui.SettingsScreen
+import com.losp.sandbox.ui.theme.SandboxTheme
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {

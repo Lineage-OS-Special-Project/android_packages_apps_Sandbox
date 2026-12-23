@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.crdroid.sandbox
+package com.losp.sandbox
 
 import android.app.Activity
 import android.app.AxSandboxManager
@@ -43,12 +43,12 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.lifecycleScope
-import com.crdroid.sandbox.security.SandboxSecurityManager
-import com.crdroid.sandbox.security.SecurityType
-import com.crdroid.sandbox.ui.LockScreen
-import com.crdroid.sandbox.ui.PasswordScreen
-import com.crdroid.sandbox.ui.PatternScreen
-import com.crdroid.sandbox.ui.theme.SandboxTheme
+import com.losp.sandbox.security.SandboxSecurityManager
+import com.losp.sandbox.security.SecurityType
+import com.losp.sandbox.ui.LockScreen
+import com.losp.sandbox.ui.PasswordScreen
+import com.losp.sandbox.ui.PatternScreen
+import com.losp.sandbox.ui.theme.SandboxTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -315,8 +315,8 @@ class AuthenticateActivity : ComponentActivity() {
         const val EXTRA_LOCKED_PACKAGE = "LOCKED_PACKAGE"
         const val EXTRA_LOCKED_UID = "LOCKED_UID"
 
-        const val ACTION_AUTHENTICATE = "com.crdroid.sandbox.action.AUTHENTICATE"
-        const val ACTION_SYSTEM_UNLOCK = "com.crdroid.sandbox.action.SYSTEM_UNLOCK"
+        const val ACTION_AUTHENTICATE = "com.losp.sandbox.action.AUTHENTICATE"
+        const val ACTION_SYSTEM_UNLOCK = "com.losp.sandbox.action.SYSTEM_UNLOCK"
 
         private const val EXIT_ANIMATION_MS = 300L
         private const val UI_DEFER_MS = 400L

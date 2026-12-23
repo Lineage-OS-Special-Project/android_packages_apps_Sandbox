@@ -5,7 +5,7 @@
 
 @file:OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 
-package com.crdroid.sandbox.ui.components
+package com.losp.sandbox.ui.components
 
 import android.database.ContentObserver
 import android.graphics.drawable.BitmapDrawable
@@ -108,9 +108,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.core.graphics.drawable.toBitmap
-import com.crdroid.sandbox.R
-import com.crdroid.sandbox.ui.theme.segmented
-import com.android.crdroid.utils.IconTinterUtils
+import com.losp.sandbox.R
+import com.losp.sandbox.ui.theme.segmented
+import com.android.losp.utils.IconTinterUtils
 
 private const val DISABLED_ALPHA = 0.38f
 

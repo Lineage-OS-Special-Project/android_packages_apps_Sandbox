@@ -15,7 +15,7 @@
  */
 @file:OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 
-package com.crdroid.sandbox.ui
+package com.losp.sandbox.ui
 
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.foundation.background
@@ -47,12 +47,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.crdroid.sandbox.R
-import com.crdroid.sandbox.security.SecurityType
-import com.crdroid.sandbox.ui.components.ClickablePreference
-import com.crdroid.sandbox.ui.components.PreferenceGroup
-import com.crdroid.sandbox.ui.components.ProvideIconStyle
-import com.crdroid.sandbox.ui.components.SandboxTextButton
+import com.losp.sandbox.R
+import com.losp.sandbox.security.SecurityType
+import com.losp.sandbox.ui.components.ClickablePreference
+import com.losp.sandbox.ui.components.PreferenceGroup
+import com.losp.sandbox.ui.components.ProvideIconStyle
+import com.losp.sandbox.ui.components.SandboxTextButton
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable

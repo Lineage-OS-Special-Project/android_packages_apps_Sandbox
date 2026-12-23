@@ -1,1 +1,1 @@
--keep class com.crdroid.sandbox.** { *; }
+-keep class com.losp.sandbox.** { *; }

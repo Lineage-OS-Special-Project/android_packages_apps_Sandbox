@@ -15,7 +15,7 @@
  */
 @file:OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 
-package com.crdroid.sandbox.ui
+package com.losp.sandbox.ui
 
 import android.app.AxSandboxManager
 import android.app.PendingIntent
@@ -171,27 +171,27 @@ import androidx.compose.ui.unit.dp
 import androidx.core.graphics.drawable.toBitmap
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
-import com.crdroid.sandbox.R
-import com.crdroid.sandbox.ui.components.BasePreference
-import com.crdroid.sandbox.ui.components.ClickablePreference
-import com.crdroid.sandbox.ui.components.CountChip
-import com.crdroid.sandbox.ui.components.EmptyState
-import com.crdroid.sandbox.ui.components.PreferenceGroup
-import com.crdroid.sandbox.ui.components.PreferenceGroupTitle
-import com.crdroid.sandbox.ui.components.PreferencePosition
-import com.crdroid.sandbox.ui.components.ProvideIconStyle
-import com.crdroid.sandbox.ui.components.ProvidePosition
-import com.crdroid.sandbox.ui.components.SandboxBottomSheet
-import com.crdroid.sandbox.ui.components.SandboxIconButton
-import com.crdroid.sandbox.ui.components.SandboxTextButton
-import com.crdroid.sandbox.ui.components.SandboxTonalButton
-import com.crdroid.sandbox.ui.components.SearchField
-import com.crdroid.sandbox.ui.components.SettingsList
-import com.crdroid.sandbox.ui.components.SettingsScaffold
-import com.crdroid.sandbox.ui.components.SwitchPreference
-import com.crdroid.sandbox.ui.components.preferenceShape
-import com.crdroid.sandbox.ui.components.rememberClickSound
-import com.crdroid.sandbox.ui.theme.segmented
+import com.losp.sandbox.R
+import com.losp.sandbox.ui.components.BasePreference
+import com.losp.sandbox.ui.components.ClickablePreference
+import com.losp.sandbox.ui.components.CountChip
+import com.losp.sandbox.ui.components.EmptyState
+import com.losp.sandbox.ui.components.PreferenceGroup
+import com.losp.sandbox.ui.components.PreferenceGroupTitle
+import com.losp.sandbox.ui.components.PreferencePosition
+import com.losp.sandbox.ui.components.ProvideIconStyle
+import com.losp.sandbox.ui.components.ProvidePosition
+import com.losp.sandbox.ui.components.SandboxBottomSheet
+import com.losp.sandbox.ui.components.SandboxIconButton
+import com.losp.sandbox.ui.components.SandboxTextButton
+import com.losp.sandbox.ui.components.SandboxTonalButton
+import com.losp.sandbox.ui.components.SearchField
+import com.losp.sandbox.ui.components.SettingsList
+import com.losp.sandbox.ui.components.SettingsScaffold
+import com.losp.sandbox.ui.components.SwitchPreference
+import com.losp.sandbox.ui.components.preferenceShape
+import com.losp.sandbox.ui.components.rememberClickSound
+import com.losp.sandbox.ui.theme.segmented
 import com.android.internal.app.HiddenNotificationInfo
 import com.android.internal.app.IHiddenNotificationListener
 import java.text.SimpleDateFormat
